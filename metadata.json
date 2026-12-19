@@ -1,0 +1,6 @@
+{
+  "name": "Pyramidal & Extrapyramidal Systems",
+  "description": "An interactive 3D neuroscience presentation exploring the anatomy, pathways, functions, and clinical importance of the pyramidal and extrapyramidal motor systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
